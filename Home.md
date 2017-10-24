@@ -1,0 +1,1 @@
+Check out the [Software Engineering Daily Open Source Guide](http://softwaredaily.herokuapp.com/)!
